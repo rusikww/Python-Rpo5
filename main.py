@@ -40,15 +40,16 @@
 # else:
 #     print('Вам не может быть меньше нулю')
 
-score = int(input("Введите ваши быллы: "))
+score = int(input("Введите ваши баллы: "))
+
 if score >= 90:
-    print('отлчно')
-elif >= 70:
-     print('хорошо')
-elif >= 50:
-     print('удовлетворительно')
+    print("отлично")
+elif score >= 70:
+    print("хорошо")
+elif score >= 50:
+    print("удовлетворительно")
 else:
-     print('неудовлетворительно')
+    print("неудовлетворительно")
 
 age = 20
 if age >= 18 and age <= 30:
@@ -65,12 +66,14 @@ if not is_student:
 
 
 # задние 2
+# задание 2
 num = 20
-if num >= 23
+
+if num >= 23:
     print('Студент')
-elif >= 16:
-     print('школьник')
-elif >= 7:
-     print('дошкольник')
+elif num >= 16:
+    print('школьник')
+elif num >= 7:
+    print('дошкольник')
 else:
-     print('молодой ) ')
+    print('молодой')
